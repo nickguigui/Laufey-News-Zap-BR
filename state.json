@@ -148,7 +148,8 @@
     "2026-11-29": {
       "on": true,
       "n_youtubeOutros": 3,
-      "curiosidade": true
+      "curiosidade": true,
+      "data": true
     }
   },
   "icons": [],
