@@ -149,7 +149,8 @@
       "on": true,
       "n_youtubeOutros": 3,
       "curiosidade": true,
-      "data": true
+      "data": true,
+      "musica": true
     }
   },
   "icons": [],
@@ -250,7 +251,8 @@
       "i ll forget about you",
       "madwoman",
       "g veit kemur",
-      "seems like old times"
+      "seems like old times",
+      "fragile"
     ],
     "figauto": [
       15,
