@@ -151,7 +151,8 @@
       "curiosidade": true,
       "data": true,
       "musica": true,
-      "n_youtubeOutros": 1
+      "n_youtubeOutros": 1,
+      "isso": true
     }
   },
   "icons": [],
@@ -200,7 +201,8 @@
       8,
       4,
       38,
-      10
+      10,
+      20
     ],
     "textos": [
       32,
