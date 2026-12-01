@@ -150,7 +150,8 @@
     },
     "2026-12-01": {
       "on": true,
-      "curiosidade": true
+      "curiosidade": true,
+      "data": true
     }
   },
   "icons": [],
