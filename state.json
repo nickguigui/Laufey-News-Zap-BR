@@ -151,7 +151,8 @@
     "2026-12-01": {
       "on": true,
       "curiosidade": true,
-      "data": true
+      "data": true,
+      "musica": true
     }
   },
   "icons": [],
@@ -266,7 +267,8 @@
       "g veit kemur",
       "seems like old times",
       "fragile",
-      "must be love"
+      "must be love",
+      "like the movies"
     ],
     "figauto": [
       15,
