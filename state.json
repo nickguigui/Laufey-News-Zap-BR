@@ -152,7 +152,8 @@
       "on": true,
       "curiosidade": true,
       "data": true,
-      "musica": true
+      "musica": true,
+      "isso": true
     }
   },
   "icons": [],
@@ -204,7 +205,8 @@
       4,
       38,
       10,
-      20
+      20,
+      68
     ],
     "textos": [
       32,
