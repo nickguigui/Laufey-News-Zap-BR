@@ -151,7 +151,8 @@
     "2026-12-02": {
       "on": true,
       "curiosidade": true,
-      "data": true
+      "data": true,
+      "musica": true
     }
   },
   "icons": [],
@@ -273,7 +274,8 @@
       "seems like old times",
       "fragile",
       "must be love",
-      "like the movies"
+      "like the movies",
+      "goddess"
     ],
     "figauto": [
       15,
