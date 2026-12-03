@@ -48,7 +48,8 @@
     "noticias": [
       "news:decmatalaufeyconfiraatrilhasonoraperfeitapararenovarsuaplaylistdenatal",
       "news:albumreviewlaufeyamatteroftime",
-      "news:laufeyawintersymphonytorontotickets2026concert"
+      "news:laufeyawintersymphonytorontotickets2026concert",
+      "news:laufeygetsfestiveonhercoverofhaveyourselfamerrylittlechristmas"
     ],
     "reddit": []
   },
@@ -151,7 +152,8 @@
       "curiosidade": true,
       "data": true,
       "musica": true,
-      "isso": true
+      "isso": true,
+      "n_noticias": 1
     }
   },
   "icons": [],
