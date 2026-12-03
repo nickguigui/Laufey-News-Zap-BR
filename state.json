@@ -149,7 +149,8 @@
     "2026-12-03": {
       "on": true,
       "curiosidade": true,
-      "data": true
+      "data": true,
+      "musica": true
     }
   },
   "icons": [],
@@ -278,7 +279,8 @@
       "fragile",
       "must be love",
       "like the movies",
-      "goddess"
+      "goddess",
+      "california and me"
     ],
     "figauto": [
       15,
