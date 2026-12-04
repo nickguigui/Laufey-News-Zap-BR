@@ -162,7 +162,8 @@
       "resposta": true,
       "mecore": true,
       "jogo": true,
-      "n_youtubeOutros": 1
+      "n_youtubeOutros": 1,
+      "off": true
     }
   },
   "icons": [],
