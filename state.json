@@ -154,7 +154,8 @@
       "off": true
     },
     "2026-12-05": {
-      "on": true
+      "on": true,
+      "curiosidade": true
     }
   },
   "icons": [],
@@ -177,7 +178,8 @@
       51,
       77,
       0,
-      50
+      50,
+      6
     ],
     "quiz": [
       69,
