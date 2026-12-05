@@ -156,7 +156,8 @@
     "2026-12-05": {
       "on": true,
       "curiosidade": true,
-      "data": true
+      "data": true,
+      "musica": true
     }
   },
   "icons": [],
@@ -299,7 +300,8 @@
       "like the movies",
       "goddess",
       "california and me",
-      "love to keep me warm"
+      "love to keep me warm",
+      "mr eclectic"
     ],
     "figauto": [
       15,
