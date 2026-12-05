@@ -155,7 +155,8 @@
     },
     "2026-12-05": {
       "on": true,
-      "curiosidade": true
+      "curiosidade": true,
+      "data": true
     }
   },
   "icons": [],
