@@ -165,7 +165,8 @@
       "quizIndex": 56,
       "resposta": true,
       "mecore": true,
-      "jogo": true
+      "jogo": true,
+      "off": true
     }
   },
   "icons": [],
