@@ -47,7 +47,8 @@
       "yto:6eY7lQLLftA",
       "yto:sNnj5QeSH7M",
       "yto:F5PEEQGye2c",
-      "yto:e26GAPNMlEQ"
+      "yto:e26GAPNMlEQ",
+      "yto:ipD6tt8SIY8"
     ],
     "deezer": [
       "dz:1130580571"
@@ -163,7 +164,10 @@
       "musica": true,
       "isso": true,
       "poll": true,
-      "figurinhas": true
+      "figurinhas": true,
+      "n_youtubeOutros": 1,
+      "quiz": true,
+      "quizIndex": 111
     }
   },
   "icons": [],
@@ -209,7 +213,8 @@
       97,
       35,
       56,
-      40
+      40,
+      111
     ],
     "isso": [
       87,
