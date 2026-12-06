@@ -167,7 +167,8 @@
       "figurinhas": true,
       "n_youtubeOutros": 1,
       "quiz": true,
-      "quizIndex": 111
+      "quizIndex": 111,
+      "resposta": true
     }
   },
   "icons": [],
