@@ -158,7 +158,8 @@
     "2026-12-06": {
       "on": true,
       "curiosidade": true,
-      "data": true
+      "data": true,
+      "musica": true
     }
   },
   "icons": [],
@@ -308,7 +309,8 @@
       "goddess",
       "california and me",
       "love to keep me warm",
-      "mr eclectic"
+      "mr eclectic",
+      "letter to my 13 year old self"
     ],
     "figauto": [
       15,
