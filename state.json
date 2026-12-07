@@ -160,7 +160,8 @@
     },
     "2026-12-07": {
       "on": true,
-      "n_youtubeOutros": 1
+      "n_youtubeOutros": 1,
+      "curiosidade": true
     }
   },
   "icons": [],
@@ -185,7 +186,8 @@
       0,
       50,
       6,
-      91
+      91,
+      74
     ],
     "quiz": [
       69,
