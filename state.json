@@ -164,7 +164,8 @@
     "2026-12-08": {
       "on": true,
       "n_youtubeOutros": 2,
-      "curiosidade": true
+      "curiosidade": true,
+      "data": true
     }
   },
   "icons": [],
