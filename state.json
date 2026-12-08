@@ -169,7 +169,8 @@
       "data": true,
       "musica": true,
       "n_noticias": 1,
-      "isso": true
+      "isso": true,
+      "poll": true
     }
   },
   "icons": [],
@@ -288,7 +289,8 @@
       87,
       51,
       80,
-      85
+      85,
+      62
     ],
     "mecore": [
       85,
