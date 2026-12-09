@@ -167,7 +167,8 @@
     },
     "2026-12-09": {
       "on": true,
-      "n_noticias": 1
+      "n_noticias": 1,
+      "curiosidade": true
     }
   },
   "icons": [],
@@ -194,7 +195,8 @@
       6,
       91,
       74,
-      78
+      78,
+      98
     ],
     "quiz": [
       69,
