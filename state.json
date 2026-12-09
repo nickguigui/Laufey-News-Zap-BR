@@ -170,7 +170,8 @@
       "n_noticias": 1,
       "curiosidade": true,
       "data": true,
-      "musica": true
+      "musica": true,
+      "isso": true
     }
   },
   "icons": [],
@@ -246,7 +247,8 @@
       15,
       88,
       28,
-      12
+      12,
+      52
     ],
     "textos": [
       32,
