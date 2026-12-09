@@ -168,7 +168,8 @@
     "2026-12-09": {
       "on": true,
       "n_noticias": 1,
-      "curiosidade": true
+      "curiosidade": true,
+      "data": true
     }
   },
   "icons": [],
