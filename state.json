@@ -61,7 +61,8 @@
       "news:albumreviewlaufeyamatteroftime",
       "news:laufeyawintersymphonytorontotickets2026concert",
       "news:laufeygetsfestiveonhercoverofhaveyourselfamerrylittlechristmas",
-      "news:averylaufeyholidayuniversonatalinodelaufeyganhaativaoemsopaulo"
+      "news:averylaufeyholidayuniversonatalinodelaufeyganhaativaoemsopaulo",
+      "news:justiceforjackyliangwyclefjeanandmcjinsantihateanthemresonatesasjacksonwangjaych"
     ],
     "reddit": []
   },
@@ -165,7 +166,8 @@
       "off": true
     },
     "2026-12-09": {
-      "on": true
+      "on": true,
+      "n_noticias": 1
     }
   },
   "icons": [],
