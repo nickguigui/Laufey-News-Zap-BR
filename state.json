@@ -173,7 +173,8 @@
     "2026-12-10": {
       "on": true,
       "curiosidade": true,
-      "data": true
+      "data": true,
+      "musica": true
     }
   },
   "icons": [],
@@ -351,7 +352,8 @@
       "letter to my 13 year old self",
       "better than snow",
       "cuckoo ballet",
-      "silver lining"
+      "silver lining",
+      "santa claus is comin to town"
     ],
     "figauto": [
       111,
