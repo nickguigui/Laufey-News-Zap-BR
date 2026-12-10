@@ -178,7 +178,8 @@
       "data": true,
       "musica": true,
       "n_youtubeOutros": 1,
-      "isso": true
+      "isso": true,
+      "poll": true
     }
   },
   "icons": [],
@@ -307,7 +308,8 @@
       80,
       85,
       62,
-      25
+      25,
+      58
     ],
     "mecore": [
       85,
