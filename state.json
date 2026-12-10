@@ -54,7 +54,8 @@
       "yto:o3Fxrc_loJM",
       "yto:_YzTWGZFwS8",
       "yto:smu7Opr_xEg",
-      "yto:Zs-txCDsovU"
+      "yto:Zs-txCDsovU",
+      "yto:_ESoNxRGagg"
     ],
     "deezer": [
       "dz:1130580571"
@@ -174,7 +175,8 @@
       "on": true,
       "curiosidade": true,
       "data": true,
-      "musica": true
+      "musica": true,
+      "n_youtubeOutros": 1
     }
   },
   "icons": [],
