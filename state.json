@@ -170,7 +170,9 @@
       "n_youtubeOutros": 1,
       "off": true
     },
-    "2026-12-10": {}
+    "2026-12-10": {
+      "on": true
+    }
   },
   "icons": [],
   "usados": {
