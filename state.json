@@ -182,7 +182,9 @@
       "n_noticias": 1,
       "isso": true,
       "poll": true,
-      "figurinhas": true
+      "figurinhas": true,
+      "quiz": true,
+      "quizIndex": 92
     }
   },
   "icons": [],
@@ -238,7 +240,8 @@
       34,
       54,
       47,
-      17
+      17,
+      92
     ],
     "isso": [
       87,
