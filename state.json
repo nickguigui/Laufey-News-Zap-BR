@@ -175,7 +175,8 @@
     "2026-12-11": {
       "on": true,
       "curiosidade": true,
-      "data": true
+      "data": true,
+      "musica": true
     }
   },
   "icons": [],
@@ -360,7 +361,8 @@
       "better than snow",
       "cuckoo ballet",
       "silver lining",
-      "santa claus is comin to town"
+      "santa claus is comin to town",
+      "bewitched"
     ],
     "figauto": [
       111,
