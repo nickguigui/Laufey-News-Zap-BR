@@ -184,7 +184,8 @@
       "poll": true,
       "figurinhas": true,
       "quiz": true,
-      "quizIndex": 92
+      "quizIndex": 92,
+      "resposta": true
     }
   },
   "icons": [],
