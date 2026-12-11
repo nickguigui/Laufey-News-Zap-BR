@@ -69,7 +69,8 @@
       "news:averylaufeyholidayuniversonatalinodelaufeyganhaativaoemsopaulo",
       "news:justiceforjackyliangwyclefjeanandmcjinsantihateanthemresonatesasjacksonwangjaych",
       "news:ejaelaufeymorespeakaboutjackyliangnycsubwaykilling",
-      "news:ejaelaufeyjacksonwangmorespeakoutaboutjackyliangnycsubwaykillingihopeweneverbeco"
+      "news:ejaelaufeyjacksonwangmorespeakoutaboutjackyliangnycsubwaykillingihopeweneverbeco",
+      "news:exclusivoagnciahqmusicreforamovimentodeativaespersonalizadasparafsnobrasilaoprom"
     ],
     "reddit": []
   },
@@ -176,7 +177,9 @@
       "on": true,
       "curiosidade": true,
       "data": true,
-      "musica": true
+      "musica": true,
+      "n_noticias": 1,
+      "isso": true
     }
   },
   "icons": [],
@@ -258,7 +261,8 @@
       28,
       12,
       52,
-      51
+      51,
+      13
     ],
     "textos": [
       32,
