@@ -181,7 +181,9 @@
       "musica": true,
       "isso": true,
       "poll": true,
-      "figurinhas": true
+      "figurinhas": true,
+      "quiz": true,
+      "quizIndex": 32
     }
   },
   "icons": [],
@@ -239,7 +241,8 @@
       54,
       47,
       17,
-      92
+      92,
+      32
     ],
     "isso": [
       87,
