@@ -187,7 +187,8 @@
       "quizIndex": 92,
       "resposta": true,
       "mecore": true,
-      "jogo": true
+      "jogo": true,
+      "off": true
     }
   },
   "icons": [],
