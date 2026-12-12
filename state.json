@@ -176,7 +176,8 @@
     },
     "2026-12-12": {
       "on": true,
-      "curiosidade": true
+      "curiosidade": true,
+      "data": true
     }
   },
   "icons": [],
