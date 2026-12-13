@@ -58,7 +58,8 @@
       "yto:smu7Opr_xEg",
       "yto:Zs-txCDsovU",
       "yto:_ESoNxRGagg",
-      "yto:D1YWF40271A"
+      "yto:D1YWF40271A",
+      "yto:TQMwlPWnK2s"
     ],
     "deezer": [
       "dz:1130580571"
@@ -175,7 +176,10 @@
       "n_youtubeOutros": 1,
       "off": true
     },
-    "2026-12-13": {}
+    "2026-12-13": {
+      "on": true,
+      "n_youtubeOutros": 1
+    }
   },
   "icons": [],
   "usados": {
