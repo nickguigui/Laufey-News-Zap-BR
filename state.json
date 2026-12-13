@@ -57,7 +57,8 @@
       "yto:_YzTWGZFwS8",
       "yto:smu7Opr_xEg",
       "yto:Zs-txCDsovU",
-      "yto:_ESoNxRGagg"
+      "yto:_ESoNxRGagg",
+      "yto:D1YWF40271A"
     ],
     "deezer": [
       "dz:1130580571"
@@ -186,7 +187,8 @@
       "quizIndex": 32,
       "resposta": true,
       "mecore": true,
-      "jogo": true
+      "jogo": true,
+      "n_youtubeOutros": 1
     }
   },
   "icons": [],
