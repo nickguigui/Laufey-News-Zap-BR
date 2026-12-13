@@ -179,7 +179,8 @@
     "2026-12-13": {
       "on": true,
       "n_youtubeOutros": 1,
-      "curiosidade": true
+      "curiosidade": true,
+      "data": true
     }
   },
   "icons": [],
