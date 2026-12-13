@@ -180,7 +180,8 @@
       "on": true,
       "n_youtubeOutros": 1,
       "curiosidade": true,
-      "data": true
+      "data": true,
+      "musica": true
     }
   },
   "icons": [],
@@ -379,7 +380,8 @@
       "silver lining",
       "santa claus is comin to town",
       "bewitched",
-      "too little too late"
+      "too little too late",
+      "from the start"
     ],
     "figauto": [
       111,
