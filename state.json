@@ -78,22 +78,6 @@
     "reddit": []
   },
   "daily": {
-    "2026-12-07": {
-      "on": true,
-      "n_youtubeOutros": 1,
-      "curiosidade": true,
-      "data": true,
-      "musica": true,
-      "isso": true,
-      "poll": true,
-      "figurinhas": true,
-      "quiz": true,
-      "quizIndex": 34,
-      "resposta": true,
-      "mecore": true,
-      "jogo": true,
-      "off": true
-    },
     "2026-12-08": {
       "on": true,
       "n_youtubeOutros": 2,
@@ -191,7 +175,8 @@
       "mecore": true,
       "jogo": true,
       "off": true
-    }
+    },
+    "2026-12-14": {}
   },
   "icons": [],
   "usados": {
