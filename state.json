@@ -179,7 +179,8 @@
     "2026-12-14": {
       "on": true,
       "curiosidade": true,
-      "data": true
+      "data": true,
+      "musica": true
     }
   },
   "icons": [],
@@ -385,7 +386,8 @@
       "santa claus is comin to town",
       "bewitched",
       "too little too late",
-      "from the start"
+      "from the start",
+      "haunted"
     ],
     "figauto": [
       111,
