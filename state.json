@@ -179,7 +179,8 @@
       "on": true,
       "curiosidade": true,
       "data": true,
-      "n_noticias": 1
+      "n_noticias": 1,
+      "musica": true
     }
   },
   "icons": [],
@@ -392,7 +393,8 @@
       "bewitched",
       "too little too late",
       "from the start",
-      "haunted"
+      "haunted",
+      "someone new"
     ],
     "figauto": [
       111,
