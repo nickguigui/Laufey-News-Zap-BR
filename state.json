@@ -183,7 +183,8 @@
       "n_noticias": 1,
       "musica": true,
       "n_youtubeOutros": 1,
-      "isso": true
+      "isso": true,
+      "poll": true
     }
   },
   "icons": [],
@@ -337,7 +338,8 @@
       83,
       6,
       11,
-      15
+      15,
+      19
     ],
     "mecore": [
       85,
