@@ -179,7 +179,8 @@
     "2026-12-16": {
       "on": true,
       "curiosidade": true,
-      "data": true
+      "data": true,
+      "musica": true
     }
   },
   "icons": [],
@@ -399,7 +400,8 @@
       "too little too late",
       "from the start",
       "haunted",
-      "someone new"
+      "someone new",
+      "second best"
     ],
     "figauto": [
       111,
