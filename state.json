@@ -190,7 +190,8 @@
       "quizIndex": 51,
       "resposta": true,
       "mecore": true,
-      "jogo": true
+      "jogo": true,
+      "off": true
     }
   },
   "icons": [],
