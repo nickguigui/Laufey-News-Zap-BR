@@ -180,7 +180,8 @@
       "on": true,
       "curiosidade": true,
       "n_youtubeOutros": 1,
-      "data": true
+      "data": true,
+      "musica": true
     }
   },
   "icons": [],
@@ -407,7 +408,8 @@
       "from the start",
       "haunted",
       "someone new",
-      "second best"
+      "second best",
+      "bored"
     ],
     "figauto": [
       111,
