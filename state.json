@@ -186,7 +186,8 @@
       "n_noticias": 2,
       "data": true,
       "musica": true,
-      "n_youtubeOutros": 1
+      "n_youtubeOutros": 1,
+      "isso": true
     }
   },
   "icons": [],
@@ -289,7 +290,8 @@
       80,
       19,
       31,
-      14
+      14,
+      78
     ],
     "textos": [
       32,
