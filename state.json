@@ -191,7 +191,8 @@
       "poll": true,
       "figurinhas": true,
       "quiz": true,
-      "quizIndex": 76
+      "quizIndex": 76,
+      "resposta": true
     }
   },
   "icons": [],
