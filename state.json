@@ -182,7 +182,8 @@
       "on": true,
       "curiosidade": true,
       "n_noticias": 1,
-      "data": true
+      "data": true,
+      "musica": true
     }
   },
   "icons": [],
@@ -416,7 +417,8 @@
       "haunted",
       "someone new",
       "second best",
-      "bored"
+      "bored",
+      "just like chet"
     ],
     "figauto": [
       111,
