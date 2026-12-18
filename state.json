@@ -189,7 +189,9 @@
       "n_youtubeOutros": 1,
       "isso": true,
       "poll": true,
-      "figurinhas": true
+      "figurinhas": true,
+      "quiz": true,
+      "quizIndex": 76
     }
   },
   "icons": [],
@@ -259,7 +261,8 @@
       8,
       51,
       90,
-      16
+      16,
+      76
     ],
     "isso": [
       87,
