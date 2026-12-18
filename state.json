@@ -188,7 +188,8 @@
       "musica": true,
       "n_youtubeOutros": 1,
       "isso": true,
-      "poll": true
+      "poll": true,
+      "figurinhas": true
     }
   },
   "icons": [],
@@ -547,7 +548,17 @@
       88,
       137,
       136,
-      123
+      123,
+      147,
+      92,
+      25,
+      17,
+      144,
+      141,
+      105,
+      154,
+      47,
+      102
     ]
   },
   "seeded": true,
