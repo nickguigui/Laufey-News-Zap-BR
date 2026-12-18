@@ -189,7 +189,8 @@
       "quiz": true,
       "quizIndex": 16,
       "resposta": true,
-      "mecore": true
+      "mecore": true,
+      "jogo": true
     }
   },
   "icons": [],
@@ -322,7 +323,8 @@
       85,
       48,
       28,
-      38
+      38,
+      84
     ],
     "enquetes": [
       66,
