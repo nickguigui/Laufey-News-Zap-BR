@@ -195,7 +195,8 @@
       "n_noticias": 1,
       "figurinhas": true,
       "quiz": true,
-      "quizIndex": 22
+      "quizIndex": 22,
+      "resposta": true
     }
   },
   "icons": [],
