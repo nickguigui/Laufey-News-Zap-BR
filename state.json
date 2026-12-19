@@ -186,7 +186,8 @@
       "on": true,
       "n_youtubeOutros": 1,
       "curiosidade": true,
-      "data": true
+      "data": true,
+      "musica": true
     }
   },
   "icons": [],
@@ -427,7 +428,8 @@
       "someone new",
       "second best",
       "bored",
-      "just like chet"
+      "just like chet",
+      "carousel"
     ],
     "figauto": [
       111,
