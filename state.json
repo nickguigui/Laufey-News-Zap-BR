@@ -192,7 +192,8 @@
       "musica": true,
       "isso": true,
       "poll": true,
-      "n_noticias": 1
+      "n_noticias": 1,
+      "figurinhas": true
     }
   },
   "icons": [],
@@ -568,7 +569,17 @@
       105,
       154,
       47,
-      102
+      102,
+      113,
+      80,
+      61,
+      85,
+      93,
+      31,
+      109,
+      20,
+      135,
+      153
     ]
   },
   "seeded": true,
