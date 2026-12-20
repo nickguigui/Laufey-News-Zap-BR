@@ -188,7 +188,8 @@
     "2026-12-20": {
       "on": true,
       "curiosidade": true,
-      "data": true
+      "data": true,
+      "musica": true
     }
   },
   "icons": [],
@@ -436,7 +437,8 @@
       "second best",
       "bored",
       "just like chet",
-      "carousel"
+      "carousel",
+      "love flew away"
     ],
     "figauto": [
       111,
