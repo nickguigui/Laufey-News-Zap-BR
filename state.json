@@ -189,7 +189,8 @@
     "2026-12-21": {
       "on": true,
       "n_noticias": 1,
-      "curiosidade": true
+      "curiosidade": true,
+      "data": true
     }
   },
   "icons": [],
