@@ -190,7 +190,8 @@
       "on": true,
       "n_noticias": 1,
       "curiosidade": true,
-      "data": true
+      "data": true,
+      "musica": true
     }
   },
   "icons": [],
@@ -445,7 +446,8 @@
       "bored",
       "just like chet",
       "carousel",
-      "love flew away"
+      "love flew away",
+      "winter wonderland"
     ],
     "figauto": [
       111,
