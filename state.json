@@ -193,7 +193,8 @@
       "on": true,
       "n_youtubeOutros": 1,
       "curiosidade": true,
-      "data": true
+      "data": true,
+      "musica": true
     }
   },
   "icons": [],
@@ -462,7 +463,8 @@
       "carousel",
       "love flew away",
       "winter wonderland",
-      "forget me not"
+      "forget me not",
+      "how i get"
     ],
     "figauto": [
       63,
