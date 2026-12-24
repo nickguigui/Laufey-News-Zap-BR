@@ -193,7 +193,8 @@
     },
     "2026-12-24": {
       "on": true,
-      "curiosidade": true
+      "curiosidade": true,
+      "data": true
     }
   },
   "icons": [],
