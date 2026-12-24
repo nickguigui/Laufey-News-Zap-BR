@@ -194,7 +194,8 @@
     "2026-12-24": {
       "on": true,
       "curiosidade": true,
-      "data": true
+      "data": true,
+      "musica": true
     }
   },
   "icons": [],
@@ -470,7 +471,8 @@
       "love flew away",
       "winter wonderland",
       "forget me not",
-      "how i get"
+      "how i get",
+      "christmas dreaming"
     ],
     "figauto": [
       63,
