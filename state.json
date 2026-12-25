@@ -71,7 +71,8 @@
       "yto:C8ftXc6bLG0",
       "yto:JrUhcQ1DZSY",
       "yto:ChjoOtyp60U",
-      "yto:twAYcIrJ3QU"
+      "yto:twAYcIrJ3QU",
+      "yto:SLqyrZqMxD0"
     ],
     "deezer": [
       "dz:1130580571"
@@ -194,7 +195,9 @@
     "2026-12-25": {
       "on": true,
       "curiosidade": true,
-      "data": true
+      "data": true,
+      "n_youtubeOutros": 1,
+      "musica": true
     }
   },
   "icons": [],
@@ -477,7 +480,8 @@
       "winter wonderland",
       "forget me not",
       "how i get",
-      "christmas dreaming"
+      "christmas dreaming",
+      "promise"
     ],
     "figauto": [
       63,
