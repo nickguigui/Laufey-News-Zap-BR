@@ -205,7 +205,8 @@
       "resposta": true,
       "mecore": true,
       "n_youtubeOutros": 1,
-      "jogo": true
+      "jogo": true,
+      "off": true
     }
   },
   "icons": [],
