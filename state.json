@@ -199,7 +199,8 @@
       "n_youtubeOutros": 1,
       "musica": true,
       "isso": true,
-      "poll": true
+      "poll": true,
+      "figurinhas": true
     }
   },
   "icons": [],
@@ -517,7 +518,17 @@
       119,
       0,
       68,
-      149
+      149,
+      108,
+      74,
+      59,
+      71,
+      107,
+      158,
+      83,
+      29,
+      156,
+      153
     ]
   },
   "seeded": true,
