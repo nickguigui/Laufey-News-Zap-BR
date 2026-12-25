@@ -204,7 +204,8 @@
       "quizIndex": 42,
       "resposta": true,
       "mecore": true,
-      "n_youtubeOutros": 1
+      "n_youtubeOutros": 1,
+      "jogo": true
     }
   },
   "icons": [],
@@ -365,7 +366,8 @@
       6,
       40,
       70,
-      27
+      27,
+      12
     ],
     "enquetes": [
       66,
