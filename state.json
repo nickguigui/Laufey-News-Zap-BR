@@ -204,7 +204,8 @@
       "poll": true,
       "figurinhas": true,
       "quiz": true,
-      "quizIndex": 19
+      "quizIndex": 19,
+      "resposta": true
     }
   },
   "icons": [],
