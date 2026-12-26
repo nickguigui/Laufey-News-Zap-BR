@@ -200,7 +200,8 @@
       "curiosidade": true,
       "data": true,
       "musica": true,
-      "isso": true
+      "isso": true,
+      "poll": true
     }
   },
   "icons": [],
@@ -409,7 +410,8 @@
       36,
       53,
       32,
-      70
+      70,
+      91
     ],
     "mecore": [
       85,
