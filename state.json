@@ -198,7 +198,8 @@
       "on": true,
       "n_youtubeOutros": 1,
       "curiosidade": true,
-      "data": true
+      "data": true,
+      "musica": true
     }
   },
   "icons": [],
@@ -488,7 +489,8 @@
       "forget me not",
       "how i get",
       "christmas dreaming",
-      "promise"
+      "promise",
+      "misty"
     ],
     "figauto": [
       63,
