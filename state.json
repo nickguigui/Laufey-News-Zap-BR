@@ -76,7 +76,8 @@
       "yto:Vrjvc3Kd2Ds",
       "yto:uM16KQjmmhQ",
       "yto:RRdEhMHt-Ac",
-      "yto:6-KGDK21AzE"
+      "yto:6-KGDK21AzE",
+      "yto:RECxOelUzBo"
     ],
     "deezer": [
       "dz:1130580571"
@@ -200,7 +201,8 @@
       "on": true,
       "curiosidade": true,
       "data": true,
-      "musica": true
+      "musica": true,
+      "n_youtubeOutros": 1
     }
   },
   "icons": [],
