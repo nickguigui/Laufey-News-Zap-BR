@@ -199,7 +199,8 @@
     "2026-12-27": {
       "on": true,
       "curiosidade": true,
-      "data": true
+      "data": true,
+      "musica": true
     }
   },
   "icons": [],
@@ -496,7 +497,8 @@
       "how i get",
       "christmas dreaming",
       "promise",
-      "misty"
+      "misty",
+      "where or when"
     ],
     "figauto": [
       63,
