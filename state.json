@@ -203,7 +203,8 @@
       "data": true,
       "musica": true,
       "n_youtubeOutros": 1,
-      "isso": true
+      "isso": true,
+      "poll": true
     }
   },
   "icons": [],
@@ -417,7 +418,8 @@
       53,
       32,
       70,
-      91
+      91,
+      2
     ],
     "mecore": [
       85,
