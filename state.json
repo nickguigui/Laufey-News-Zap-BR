@@ -206,7 +206,8 @@
     "2026-12-28": {
       "on": true,
       "n_youtubeOutros": 3,
-      "curiosidade": true
+      "curiosidade": true,
+      "data": true
     }
   },
   "icons": [],
