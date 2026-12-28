@@ -215,7 +215,8 @@
       "figurinhas": true,
       "quiz": true,
       "quizIndex": 116,
-      "resposta": true
+      "resposta": true,
+      "mecore": true
     }
   },
   "icons": [],
@@ -479,7 +480,8 @@
       53,
       58,
       57,
-      71
+      71,
+      3
     ],
     "musicas": [
       "slow down",
