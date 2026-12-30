@@ -211,7 +211,8 @@
       "on": true,
       "n_youtubeOutros": 1,
       "curiosidade": true,
-      "data": true
+      "data": true,
+      "musica": true
     }
   },
   "icons": [],
@@ -529,7 +530,8 @@
       "misty",
       "where or when",
       "what love will do to you",
-      "snow white"
+      "snow white",
+      "while you were sleeping"
     ],
     "figauto": [
       63,
