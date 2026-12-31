@@ -212,7 +212,8 @@
     "2026-12-31": {
       "on": true,
       "curiosidade": true,
-      "data": true
+      "data": true,
+      "musica": true
     }
   },
   "icons": [],
@@ -537,7 +538,8 @@
       "where or when",
       "what love will do to you",
       "snow white",
-      "while you were sleeping"
+      "while you were sleeping",
+      "dance with you tonight"
     ],
     "figauto": [
       63,
