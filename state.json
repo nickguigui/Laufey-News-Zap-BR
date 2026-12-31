@@ -221,7 +221,8 @@
       "figurinhas": true,
       "n_youtubeOutros": 2,
       "quiz": true,
-      "quizIndex": 2
+      "quizIndex": 2,
+      "resposta": true
     }
   },
   "icons": [],
