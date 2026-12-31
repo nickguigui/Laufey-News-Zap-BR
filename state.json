@@ -222,7 +222,8 @@
       "n_youtubeOutros": 2,
       "quiz": true,
       "quizIndex": 2,
-      "resposta": true
+      "resposta": true,
+      "mecore": true
     }
   },
   "icons": [],
@@ -504,7 +505,8 @@
       71,
       3,
       82,
-      24
+      24,
+      52
     ],
     "musicas": [
       "slow down",
