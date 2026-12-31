@@ -211,7 +211,8 @@
     },
     "2026-12-31": {
       "on": true,
-      "curiosidade": true
+      "curiosidade": true,
+      "data": true
     }
   },
   "icons": [],
