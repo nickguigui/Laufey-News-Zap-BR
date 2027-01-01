@@ -91,7 +91,8 @@
       "yto:oawutLKYxRU",
       "yto:xR5eSFX_-FU",
       "yto:oamDrgKp_SE",
-      "yto:OcnSFTlHz14"
+      "yto:OcnSFTlHz14",
+      "yto:18OjfE86NI8"
     ],
     "deezer": [
       "dz:1130580571"
@@ -214,7 +215,8 @@
       "off": true
     },
     "2027-01-01": {
-      "on": true
+      "on": true,
+      "n_youtubeOutros": 1
     }
   },
   "icons": [],
