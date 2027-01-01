@@ -217,7 +217,8 @@
     "2027-01-01": {
       "on": true,
       "n_youtubeOutros": 1,
-      "curiosidade": true
+      "curiosidade": true,
+      "data": true
     }
   },
   "icons": [],
