@@ -216,7 +216,8 @@
     },
     "2027-01-01": {
       "on": true,
-      "n_youtubeOutros": 1
+      "n_youtubeOutros": 1,
+      "curiosidade": true
     }
   },
   "icons": [],
@@ -266,7 +267,8 @@
       101,
       53,
       43,
-      75
+      75,
+      25
     ],
     "quiz": [
       69,
