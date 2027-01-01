@@ -227,7 +227,8 @@
       "poll": true,
       "figurinhas": true,
       "quiz": true,
-      "quizIndex": 77
+      "quizIndex": 77,
+      "resposta": true
     }
   },
   "icons": [],
