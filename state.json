@@ -222,7 +222,8 @@
     "2027-01-02": {
       "on": true,
       "n_youtubeOutros": 2,
-      "curiosidade": true
+      "curiosidade": true,
+      "data": true
     }
   },
   "icons": [],
