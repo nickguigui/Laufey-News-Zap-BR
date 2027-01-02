@@ -230,7 +230,8 @@
       "quizIndex": 77,
       "resposta": true,
       "mecore": true,
-      "jogo": true
+      "jogo": true,
+      "off": true
     }
   },
   "icons": [],
